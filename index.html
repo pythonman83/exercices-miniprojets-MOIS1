@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO de base -->
+    <meta name="description" content="20 exercices pratiques et 4 mini-projets pour maîtriser le MOIS 1 : HTML5, CSS3, environnement de développement. Formation DWWM MODE 83.">
+    <meta name="keywords" content="exercices HTML5, exercices CSS3, pratique développement web, projets HTML CSS, formation DWWM, MODE 83">
+    <meta name="author" content="MODE 83 - Jean-Claude Ferré">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://www.mode83.fr/formation-dwwm-mois1-exercices">
+
+    <!-- Langue -->
+    <meta http-equiv="Content-Language" content="fr">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="MODE 83">
+    <meta property="og:title" content="Exercices MOIS 1 - HTML5/CSS3 | Formation DWWM 2026">
+    <meta property="og:description" content="20 exercices et 4 mini-projets pour maîtriser les fondamentaux du développement web.">
+    <meta property="og:url" content="https://www.mode83.fr/formation-dwwm-mois1-exercices">
+    <meta property="og:image" content="https://www.mode83.fr/assets/images/og-exercices-mois1.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Exercices MOIS 1 - HTML5/CSS3">
+    <meta name="twitter:description" content="20 exercices et 4 mini-projets pratiques">
+    <meta name="twitter:image" content="https://www.mode83.fr/assets/images/og-exercices-mois1.jpg">
+
+    <!-- Mobile & UX -->
+    <meta name="theme-color" content="#0a1628">
+    <meta name="msapplication-TileColor" content="#0a1628">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- Performance -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- Bootstrap 5.3.0 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="shortcut icon" href="images/favicon2.webp" type="image/x-icon">
+
+    <title>Exercices pratiques MOIS 1 - HTML5/CSS3 | Formation DWWM 2026 | MODE 83</title>
+
+    <link rel="stylesheet" href="mois1-styles.css">
+</head>
+
+<body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Animated Background -->
+    <div class="bg-animated"></div>
+    <div class="grid-pattern"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>MODE 83 DRAGUIGNAN
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Bouton de navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto" style="font-size: 1.3rem;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://pythonman83.github.io/MOIS-1--CCP1-Front-end-DWWM-2026-2027/" target="_blank">Retour au cours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#exercices">Exercices</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projets">Mini-projets</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="accueil">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <div class="hero-badge" style="font-size: 1.2rem;">
+                        <i class="bi bi-clipboard-check-fill me-2"></i>
+                        MOIS 1 • Exercices et mini-projets pratiques
+                    </div>
+                    <div class="hero-title-wrapper">
+                         <h1 class="hero-title">
+                            Mettez en pratique<br>
+                            <span class="gradient-text">vos nouvelles compétences</span>
+                         </h1>
+
+                         <img
+                            src="images/favicon2.webp"
+                            alt="Exercices pratiques HTML5 CSS3 - Mois 1"
+                            class="hero-title-image"
+                         />
+                    </div>
+
+                    <p class="hero-subtitle" style="font-size: 1.4rem;">
+                        20 exercices progressifs et 4 mini-projets pour consolider vos acquis en HTML5 et CSS3. 
+                        Chaque exercice vous rapproche de la maîtrise du développement front-end !
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">20</span>
+                            <span class="stat-label">Exercices</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">4</span>
+                            <span class="stat-label">Mini-projets</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">3</span>
+                            <span class="stat-label">Niveaux</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">100%</span>
+                            <span class="stat-label">Pratique</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons" >
+                        <a href="#exercices" class="btn btn-gradient" style="font-size: 1.2rem;">
+                            <i class="bi bi-play-circle me-2"></i>Commencer les exercices
+                        </a>
+                        <a href="#projets" class="btn btn-outline-light-custom" style="font-size: 1.2rem;">
+                            <i class="bi bi-rocket me-2"></i>Voir les mini-projets
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructions -->
+    <section class="section" style="padding-top: 50px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card fade-in">
+                        <h2 class="mb-4"><i class="bi bi-lightbulb me-2" style="color: var(--accent-orange);"></i>Consignes importantes</h2>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="instruction-item">
+                                    <div class="instruction-icon">
+                                        <i class="bi bi-folder-plus"></i>
+                                    </div>
+                                    <h3>Créez un dossier</h3>
+                                    <p style="font-size: 1.2rem;">Pour chaque exercice, créez un dossier séparé avec les fichiers HTML et CSS nécessaires.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="instruction-item">
+                                    <div class="instruction-icon">
+                                        <i class="bi bi-code-square"></i>
+                                    </div>
+                                    <h3>Codez sans copier</h3>
+                                    <p style="font-size: 1.2rem;">Tapez le code vous-même pour développer votre mémoire musculaire et comprendre chaque ligne.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="instruction-item">
+                                    <div class="instruction-icon">
+                                        <i class="bi bi-check-circle"></i>
+                                    </div>
+                                    <h3>Testez et validez</h3>
+                                    <p style="font-size: 1.2rem;">Vérifiez votre code dans le navigateur et utilisez les DevTools pour déboguer.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercices Section -->
+    <section class="section" id="exercices">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-journal-code me-2"></i>Exercices</span>
+                <h2 class="section-title">20 exercices progressifs</h2>
+                <p class="section-desc" style="font-size: 1.3rem;">Du débutant au niveau avancé</p>
+            </div>
+
+            <!-- Légende des niveaux -->
+            <div class="row mb-4 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="difficulty-legend">
+                        <div class="difficulty-item">
+                            <span class="badge-difficulty beginner">Débutant</span>
+                            <span class="difficulty-desc" style="font-size: 1.2rem;">Bases et concepts simples</span>
+                        </div>
+                        <div class="difficulty-item">
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                            <span class="difficulty-desc" style="font-size: 1.2rem;">Combinaison de plusieurs concepts</span>
+                        </div>
+                        <div class="difficulty-item">
+                            <span class="badge-difficulty advanced">Avancé</span>
+                            <span class="difficulty-desc" style="font-size: 1.2rem;">Exercices complets et compliqués</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCICES DÉBUTANTS (1-8) -->
+            <h3 class="text-center mb-4 fade-in" style="color: var(--accent-green);">
+                <i class="bi bi-star-fill me-2"></i>Niveau débutant
+            </h3>
+
+            <div class="row g-4">
+                <!-- Exercice 1 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">01</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Ma première page HTML5</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Structure</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une page HTML5 valide avec un titre, un en-tête, un paragraphe de présentation 
+                            et un pied de page contenant votre nom.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser le doctype HTML5</li>
+                                <li>Structurer avec &lt;header&gt;, &lt;main&gt;, &lt;footer&gt;</li>
+                                <li>Ajouter des meta tags (charset, viewport)</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>15 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 2 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">02</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Liste de courses</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Listes</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une liste de courses avec au moins 10 articles. Utilisez une liste non ordonnée 
+                            et organisez les articles par catégorie (fruits, légumes, produits laitiers).
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Maîtriser les balises &lt;ul&gt; et &lt;li&gt;</li>
+                                <li>Imbriquer des listes</li>
+                                <li>Structurer le contenu logiquement</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>20 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 3 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">03</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Liens de navigation</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Navigation</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une barre de navigation avec 5 liens : Accueil, À propos, Services, Portfolio, Contact. 
+                            Utilisez la balise &lt;nav&gt; et structurez avec une liste.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser la balise sémantique &lt;nav&gt;</li>
+                                <li>Créer des liens avec &lt;a href="#"&gt;</li>
+                                <li>Structurer une navigation accessible</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>20 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 4 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">04</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Tableau de notes</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Tableaux</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un tableau affichant vos notes dans 5 matières. Incluez les colonnes : 
+                            Matière, Note, Coefficient, Note coefficientée. Ajoutez une ligne de total.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Structurer un tableau avec &lt;table&gt;, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;</li>
+                                <li>Utiliser &lt;th&gt; et &lt;td&gt; correctement</li>
+                                <li>Ajouter un &lt;caption&gt; pour l'accessibilité</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>25 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 5 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">05</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Styliser un titre</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Typographie</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un titre H1 et stylisez-le avec CSS : changez la couleur, la taille, 
+                            la police, ajoutez un espacement et centrez-le. Créez un fichier CSS séparé.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Lier un fichier CSS externe</li>
+                                <li>Utiliser les propriétés : color, font-size, font-family, text-align</li>
+                                <li>Comprendre les unités (px, rem, %)</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>20 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 6 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">06</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Carte de visite simple</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Box Model</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une carte de visite avec votre nom, métier et coordonnées. 
+                            Utilisez padding, margin, border et background-color pour la styliser.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Comprendre le box model (margin, padding, border)</li>
+                                <li>Utiliser border-radius pour arrondir les coins</li>
+                                <li>Appliquer des couleurs de fond</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>25 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 7 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">07</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Boutons colorés</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Sélecteurs</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez 4 boutons avec des classes différentes (primary, success, warning, danger). 
+                            Chaque bouton doit avoir sa propre couleur et un effet au survol.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser les sélecteurs de classe</li>
+                                <li>Appliquer la pseudo-classe :hover</li>
+                                <li>Gérer les transitions CSS</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>30 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 8 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">08</span>
+                            <span class="badge-difficulty beginner">Débutant</span>
+                        </div>
+                        <h4 class="exercise-title">Formulaire de contact simple</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Formulaires</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un formulaire avec les champs : Nom, Email, Message. 
+                            Ajoutez des labels, un attribut placeholder et un bouton d'envoi.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer un formulaire avec &lt;form&gt;</li>
+                                <li>Associer &lt;label&gt; et &lt;input&gt; avec l'attribut for</li>
+                                <li>Utiliser les types d'input (text, email, textarea)</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>30 minutes
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCICES INTERMÉDIAIRES (9-15) -->
+            <h3 class="text-center mb-4 mt-5 fade-in" style="color: var(--accent-orange);">
+                <i class="bi bi-star-fill me-2"></i><i class="bi bi-star-fill me-2"></i>Niveau intermédiaire
+            </h3>
+
+            <div class="row g-4">
+                <!-- Exercice 9 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">09</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Menu de navigation stylisé</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Navigation</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un menu de navigation horizontal avec effet de soulignement au survol. 
+                            Utilisez display: inline-block et les transitions CSS.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Transformer une liste verticale en menu horizontal</li>
+                                <li>Utiliser ::after pour créer l'effet de soulignement</li>
+                                <li>Ajouter des transitions fluides</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>45 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 10 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">10</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Grille de cartes produits</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Layout</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez 6 cartes de produits (image, titre, prix, description courte) 
+                            et disposez-les en grille 3x2 avec du spacing uniforme.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser float ou inline-block pour la disposition</li>
+                                <li>Gérer les espacements avec margin</li>
+                                <li>Créer des cartes cohérentes</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>50 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 11 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">11</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Formulaire d'inscription complet</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Validation</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un formulaire d'inscription avec validation HTML5 : nom, prénom, email, 
+                            mot de passe, confirmation, date de naissance, genre (radio), acceptation CGU (checkbox).
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser les attributs required, pattern, minlength</li>
+                                <li>Gérer les inputs radio et checkbox</li>
+                                <li>Valider avec les types HTML5 (email, date, password)</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>60 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 12 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">12</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Tableau responsive des résultats</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Tableaux</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un tableau de résultats sportifs (équipe, points, victoires, défaites) 
+                            avec alternance de couleurs de lignes et effet hover. Stylisez l'en-tête.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser :nth-child pour alterner les couleurs</li>
+                                <li>Appliquer :hover sur les lignes</li>
+                                <li>Styliser un tableau professionnel</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>45 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 13 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">13</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Galerie d'images avec légendes</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Semantic</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une galerie de 9 images avec légendes en utilisant les balises 
+                            &lt;figure&gt; et &lt;figcaption&gt;. Ajoutez un effet zoom au survol.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser les balises sémantiques &lt;figure&gt; et &lt;figcaption&gt;</li>
+                                <li>Créer un effet zoom avec transform: scale()</li>
+                                <li>Gérer overflow: hidden pour l'effet</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>50 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 14 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">14</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Page About avec sidebar</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Layout</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une page "À propos" avec une sidebar latérale fixe (navigation) 
+                            et un contenu principal. Utilisez position: fixed pour la sidebar.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Maîtriser position: fixed</li>
+                                <li>Créer un layout 2 colonnes</li>
+                                <li>Gérer les espacements pour éviter les chevauchements</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>60 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 15 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">15</span>
+                            <span class="badge-difficulty intermediate">Intermédiaire</span>
+                        </div>
+                        <h4 class="exercise-title">Card avec badge positionné</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Position</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une carte de produit avec un badge "NOUVEAU" ou "PROMO" 
+                            positionné en absolute dans le coin supérieur droit de la carte.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser position: relative sur le parent</li>
+                                <li>Utiliser position: absolute sur l'enfant (badge)</li>
+                                <li>Comprendre le positionnement relatif/absolu</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>40 minutes
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXERCICES AVANCÉS (16-20) -->
+            <h3 class="text-center mb-4 mt-5 fade-in" style="color: var(--accent-pink);">
+                <i class="bi bi-star-fill me-2"></i><i class="bi bi-star-fill me-2"></i><i class="bi bi-star-fill me-2"></i>Niveau avancé
+            </h3>
+
+            <div class="row g-4">
+                <!-- Exercice 16 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">16</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Page d'article de blog complète</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">Sémantique</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une page d'article avec toutes les balises sémantiques : header, nav, main, 
+                            article, section, aside (articles connexes), footer. Incluez métadonnées et breadcrumb.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Utiliser correctement toutes les balises sémantiques</li>
+                                <li>Structurer un article professionnel</li>
+                                <li>Ajouter des métadonnées (auteur, date, catégorie)</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>90 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 17 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">17</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Timeline verticale CSS</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Position</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez une timeline verticale de votre parcours avec des événements alternés 
+                            gauche/droite. Utilisez ::before et ::after pour la ligne et les points.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Maîtriser les pseudo-éléments ::before et ::after</li>
+                                <li>Créer un design complexe avec CSS pur</li>
+                                <li>Utiliser position absolute et relative</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>90 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 18 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">18</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Formulaire multi-étapes</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Formulaires</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez un formulaire sur 3 étapes (Informations personnelles / Adresse / Confirmation) 
+                            avec une barre de progression visuelle en haut. Utilisez display: none pour gérer les étapes.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer un système multi-étapes en CSS pur</li>
+                                <li>Gérer l'affichage conditionnel avec display</li>
+                                <li>Créer une barre de progression stylisée</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>120 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 19 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">19</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Pricing table avec comparaison</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Créez 3 cartes de pricing (Basic, Pro, Enterprise) avec liste de features, 
+                            prix et bouton CTA. Mettez en valeur la carte "Pro" avec un effet de surélévation.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Créer un design commercial professionnel</li>
+                                <li>Utiliser box-shadow et transform pour les effets</li>
+                                <li>Gérer l'alignement vertical des éléments</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>90 minutes
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exercice 20 -->
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="exercise-card">
+                        <div class="exercise-header">
+                            <span class="exercise-number">20</span>
+                            <span class="badge-difficulty advanced">Avancé</span>
+                        </div>
+                        <h4 class="exercise-title">Clone de page d'accueil</h4>
+                        <div class="exercise-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Intégration</span>
+                        </div>
+                        <p class="exercise-desc">
+                            Choisissez un site simple que vous aimez et recréez sa page d'accueil 
+                            en HTML/CSS. Respectez la structure, les couleurs et la typographie.
+                        </p>
+                        <div class="exercise-objectives">
+                            <h5>Objectifs :</h5>
+                            <ul>
+                                <li>Analyser et reproduire un design existant</li>
+                                <li>Utiliser les DevTools pour inspecter</li>
+                                <li>Synthétiser toutes vos compétences MOIS 1</li>
+                            </ul>
+                        </div>
+                        <div class="exercise-duration">
+                            <i class="bi bi-clock me-2"></i>180 minutes
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini-Projets Section -->
+    <section class="section bg-darker" id="projets">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-badge" style="font-size: 1.2rem;"><i class="bi bi-rocket-takeoff me-2"></i>Mini-projets</span>
+                <h2 class="section-title">4 projets de synthèse</h2>
+                <p class="section-desc" style="font-size: 1.4rem;">Mettez en pratique toutes vos compétences</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Projet 1 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 1</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>4-6 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-person-badge me-2" style="color: var(--accent-blue);"></i>
+                            Portfolio personnel V1
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">HTML5</span>
+                            <span class="tag-project">CSS3</span>
+                            <span class="tag-project">Responsive</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez votre premier portfolio professionnel avec les sections suivantes : 
+                            En-tête avec photo et présentation, À propos, Compétences (listes), 
+                            Formations (timeline simple), Contact (formulaire).
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>HTML5 sémantique</strong> : header, nav, main, section, article, footer</li>
+                                <li><strong>CSS externe</strong> : fichier styles.css bien organisé avec commentaires</li>
+                                <li><strong>Navigation fixe</strong> : menu qui reste visible au scroll</li>
+                                <li><strong>Box model maîtrisé</strong> : marges, paddings, bordures cohérents</li>
+                                <li><strong>Formulaire validé</strong> : tous les champs avec validation HTML5</li>
+                                <li><strong>Design cohérent</strong> : palette de couleurs, typographie unifiée</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>index.html (structure sémantique complète)</li>
+                                <li>styles.css (CSS organisé et commenté)</li>
+                                <li>Dossier images/ avec vos photos</li>
+                                <li>README.txt expliquant votre démarche</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 2</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>5-7 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-shop me-2" style="color: var(--accent-green);"></i>
+                            Site vitrine d'entreprise
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">HTML5</span>
+                            <span class="tag-project">CSS3</span>
+                            <span class="tag-project">Multi-pages</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez un site vitrine de 4 pages pour une entreprise fictive (restaurant, salon de coiffure, 
+                            ou autre) : Accueil, Services, Galerie, Contact. Navigation cohérente entre les pages.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>4 pages HTML</strong> avec structure identique et navigation commune</li>
+                                <li><strong>Header et Footer</strong> identiques sur toutes les pages</li>
+                                <li><strong>Page Accueil</strong> : hero section, présentation, 3 services en cards</li>
+                                <li><strong>Page Services</strong> : liste détaillée avec icônes et descriptions</li>
+                                <li><strong>Page Galerie</strong> : grille d'images 3x3 avec légendes</li>
+                                <li><strong>Page Contact</strong> : formulaire + carte (iframe Google Maps)</li>
+                                <li><strong>CSS réutilisable</strong> : classes utilitaires et composants modulaires</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>index.html, services.html, galerie.html, contact.html</li>
+                                <li>styles.css (organisé par sections avec commentaires)</li>
+                                <li>Dossier images/ avec toutes les ressources</li>
+                                <li>Charte graphique documentée (couleurs, polices)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 3</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>6-8 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-newspaper me-2" style="color: var(--accent-orange);"></i>
+                            Blog thématique
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">HTML5</span>
+                            <span class="tag-project">CSS3</span>
+                            <span class="tag-project">Articles</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez un blog sur un thème de votre choix (tech, cuisine, voyage) avec une page d'accueil 
+                            listant les articles et 3 pages d'articles complets. Sidebar avec catégories et articles populaires.
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>Page d'accueil</strong> : grille d'aperçus d'articles (image, titre, extrait, lire la suite)</li>
+                                <li><strong>3 pages d'article</strong> : structure complète avec header, meta, contenu, aside</li>
+                                <li><strong>Sidebar fixe</strong> : catégories, articles populaires, recherche</li>
+                                <li><strong>Breadcrumb</strong> : fil d'Ariane sur chaque page article</li>
+                                <li><strong>Commentaires simulés</strong> : section avec avatar, nom, date, texte</li>
+                                <li><strong>Typography riche</strong> : titres, paragraphes, citations, listes, code inline</li>
+                                <li><strong>Tables dans articles</strong> : au moins un article avec tableau de données</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>index.html + 3 fichiers article.html</li>
+                                <li>styles.css avec sections blog, article, sidebar</li>
+                                <li>Dossier images/ avec illustrations</li>
+                                <li>Documentation de la structure du blog</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="col-lg-6 fade-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-number">PROJET 4</span>
+                            <span class="project-duration" style="font-size: 1.2rem;"><i class="bi bi-clock me-2"></i>8-10 heures</span>
+                        </div>
+                        <h3 class="project-title">
+                            <i class="bi bi-mortarboard me-2" style="color: var(--accent-purple);"></i>
+                            Plateforme de cours en ligne
+                        </h3>
+                        <div class="project-tags">
+                            <span class="tag-project">HTML5</span>
+                            <span class="tag-project">CSS3</span>
+                            <span class="tag-project">Complet</span>
+                        </div>
+                        <p class="project-desc">
+                            Créez une plateforme de cours en ligne avec : page d'accueil, catalogue de cours, 
+                            page de détail d'un cours, page de connexion/inscription, page "Mon compte".
+                        </p>
+                        <div class="project-requirements">
+                            <h4><i class="bi bi-check2-square me-2"></i>Exigences techniques :</h4>
+                            <ul>
+                                <li><strong>Page Accueil</strong> : hero, catégories populaires, cours tendance, témoignages</li>
+                                <li><strong>Page Catalogue</strong> : filtres (catégorie, niveau), grille de cours avec cards</li>
+                                <li><strong>Page Cours</strong> : détail complet (vidéo iframe, description, syllabus en tableau, avis)</li>
+                                <li><strong>Page Connexion/Inscription</strong> : formulaires avec onglets ou sections séparées</li>
+                                <li><strong>Page Mon compte</strong> : profil utilisateur, mes cours, progression (barres de progression CSS)</li>
+                                <li><strong>Navigation adaptative</strong> : menu différent avant/après "connexion"</li>
+                                <li><strong>Footer complet</strong> : liens, réseaux sociaux, newsletter</li>
+                                <li><strong>Accessibilité</strong> : ARIA, labels, contraste, structure sémantique</li>
+                            </ul>
+                        </div>
+                        <div class="project-deliverables">
+                            <h5><i class="bi bi-folder-check me-2"></i>Livrables :</h5>
+                            <ul>
+                                <li>5 fichiers HTML minimum</li>
+                                <li>styles.css organisé en composants réutilisables</li>
+                                <li>Dossier images/ et assets/</li>
+                                <li>Documentation complète du projet (README.md)</li>
+                                <li>Sitemap (schéma de l'arborescence)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conseils pour les projets -->
+            <div class="row mt-5 fade-in">
+                <div class="col-lg-10 mx-auto">
+                    <div class="glass-card">
+                        <h4 class="mb-4" style="font-size: 1.6rem;">
+                            <i class="bi bi-lightbulb-fill me-2" style="color: var(--accent-cyan);"></i>
+                            Conseils pour réussir vos mini-projets
+                        </h4>
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="tip-item">
+                                    <h5 style="font-size: 1.4rem;"><i class="bi bi-1-circle-fill me-2" style="color: var(--accent-blue);"></i>Planifiez avant de coder</h5>
+                                    <p style="font-size: 1.2rem;">Créez un wireframe (schéma) de vos pages sur papier ou avec un outil simple. <br> 
+                                    Définissez votre palette de couleurs et votre typographie avant de commencer.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="tip-item">
+                                    <h5 style="font-size: 1.4rem;"><i class="bi bi-2-circle-fill me-2" style="color: var(--accent-cyan);"></i>Commencez par le HTML</h5>
+                                    <p style="font-size: 1.2rem;">Structurez d'abord tout votre contenu en HTML avec les bonnes balises sémantiques. <br> 
+                                    Le CSS vient ensuite pour la mise en forme.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="tip-item">
+                                    <h5 style="font-size: 1.4rem;"><i class="bi bi-3-circle-fill me-2" style="color: var(--accent-green);"></i>Testez régulièrement</h5>
+                                    <p style="font-size: 1.2rem;">Ouvrez votre page dans le navigateur après chaque modification importante. <br> 
+                                    Utilisez les DevTools (F12) pour déboguer et ajuster.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="tip-item">
+                                    <h5 style="font-size: 1.4rem;"><i class="bi bi-4-circle-fill me-2" style="color: var(--accent-orange);"></i>Organisez votre code</h5>
+                                    <p style="font-size: 1.2rem;">Utilisez des commentaires dans votre CSS pour séparer les sections. 
+                                    Indentez correctement votre HTML. Un code propre est un code maintenable.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="tip-item">
+                                    <h5 style="font-size: 1.4rem;"><i class="bi bi-5-circle-fill me-2" style="color: var(--accent-purple);"></i>Utilisez Git</h5>
+                                    <p style="font-size: 1.2rem;">Initialisez un dépôt Git pour chaque projet et faites des commits réguliers. <br> 
+                                    C'est l'occasion de pratiquer le versioning vu dans le module 2.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="tip-item">
+                                    <h5 style="font-size: 1.4rem;"><i class="bi bi-6-circle-fill me-2" style="color: var(--accent-pink);"></i>Validez votre code</h5>
+                                    <p style="font-size: 1.2rem;">Utilisez le validateur W3C <a href="https://validator.w3.org/" target="_blank">(validator.w3.org)</a> et <a href="https://jigsaw.w3.org/css-validator/" target="_blank">CSS Validator</a> pour vérifier que votre HTML 
+                                    et CSS sont conformes aux standards.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <i class="bi bi-code-slash me-2"></i>MODE 83
+                    </div>
+                    <p class="footer-text" style="font-size: 1.1rem;">
+                        Centre de formation au numérique depuis 1996.<br>
+                        Draguignan, Var (83)
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase  text-white mb-3">Ressources</h6>
+                    <div class="footer-links" style="font-size: 1.1rem;">
+                        <a href="https://pythonman83.github.io/MOIS-1--CCP1-Front-end-DWWM-2026-2027/" target="_blank"><i class="bi bi-book me-2"></i>Retour au cours MOIS 1</a>
+                        <a href="#exercices"><i class="bi bi-journal-code me-2"></i>20 Exercices</a>
+                        <a href="#projets"><i class="bi bi-rocket me-2"></i>4 Mini-projets</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase  text-white mb-3">Aide</h6>
+                    <div class="footer-links" style="font-size: 1.1rem;">
+                        <a href="#"><i class="bi bi-question-circle me-2"></i>FAQ</a>
+                        <a href="#"><i class="bi bi-chat-dots me-2"></i>Forum d'entraide</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: var(--glass-border);">
+            <div class="text-center">
+                <p class="text-white l mb-0">
+                    © 2026 MODE 83 - Exercices pratiques MOIS 1 - Formation DWWM
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button PREMIUM -->
+    <button class="back-to-top" id="backToTop" title="Retour en haut" aria-label="Retour en haut de la page">
+        <i class="bi bi-chevron-double-up"></i>
+    </button>
+
+    <!-- Print Button -->
+    <button class="print-btn" id="printBtn" title="Imprimer" aria-label="Imprimer la page">
+        <i class="bi bi-printer"></i>
+    </button>
+
+    <!-- Bootstrap 5.3.0 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="mois1-script.js"></script>
+</body>
+</html>
